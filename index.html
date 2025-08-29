@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gamers Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="bgCanvas"></canvas>
+    <div class="overlay"></div>
+
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">Gamers Hub</div>
+      <ul id="menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- Hero Box -->
+    <div class="hero-box">
+      <h1 id="typing"></h1>
+      <p>Your ultimate destination for gaming madness!</p>
+      <!-- <button id="musicToggle" class="music-btn">🔇 Music Off</button> -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <!-- Left Text -->
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+          At <span class="highlight">Gamers Hub</span>, we don’t just play games —
+          we live them. From casual players to esports warriors, our mission is to
+          create a neon-fueled community where legends are born ⚡.  
+        </p>
+        <p>
+          Powered by passion, skill, and epic vibes, we are the ultimate hub for
+          tournaments, streaming, and gamer connections. 🚀
+        </p>
+      </div>
+
+      <!-- Right Image -->
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1593369723753-9bfe834937df?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="About Gamers Hub">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services parallax">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service-card">
+        <h3>🎮 Tournaments</h3>
+        <p>Join neon-lit online and LAN tournaments. Fight, win, and claim glory!</p>
+      </div>
+      <div class="service-card">
+        <h3>⚡ Streaming</h3>
+        <p>Stream your gameplay live with our gamer-friendly platform.</p>
+      </div>
+      <div class="service-card">
+        <h3>🕹️ Community</h3>
+        <p>Connect with pro gamers, form squads, and dominate together.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery parallax">
+    <h2>Game Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1665041982909-8a86864a1e49?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 1"></div>
+      <div class="gallery-item"><img src="https://plus.unsplash.com/premium_photo-1677870728087-2257ce93bfe9?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 2"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1631896928983-2c94ea6f97e8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 3"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 4"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1585620385456-4759f9b5c7d9?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 5"></div>
+      <div class="gallery-item"><img src="https://plus.unsplash.com/premium_photo-1683141331949-64810cfc4ca3?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 6"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1664092815859-8d9a25c719fd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 7"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1736001685461-bfb386d24cfd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Game 8"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop autoplay muted>
+    <!-- Replace with your actual file path -->
+    <source src="Love_Is_War.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
